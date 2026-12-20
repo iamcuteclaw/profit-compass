@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>净利罗盘 Profit Compass｜电商利润与保本售价计算器</title>
+  <meta name="description" content="免费、无需注册的电商利润计算器。计算淘宝、拼多多、京东、抖店及跨境商品的单件净利润、净利率、保本售价、最大广告成本与月度利润。数据仅在本机计算。">
+  <meta property="og:title" content="净利罗盘 Profit Compass">
+  <meta property="og:description" content="把平台佣金、广告、退货、物流和税费算清，再决定要不要卖。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iamcuteclaw.github.io/profit-compass/">
+  <link rel="canonical" href="https://iamcuteclaw.github.io/profit-compass/">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "净利罗盘 Profit Compass",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any modern browser",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    "description": "Privacy-first e-commerce profit and break-even price calculator."
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="净利罗盘首页">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span><strong>净利罗盘</strong><small>Profit Compass</small></span>
+    </a>
+    <nav aria-label="主要导航">
+      <a href="#calculator">免费计算</a>
+      <a href="#bundle">批量工作簿</a>
+      <a href="#method">计算方法</a>
+    </nav>
+    <a class="header-action" href="#calculator">开始计算</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">给小团队和个体卖家的定价工具</p>
+        <h1>把每一单的<br>真实利润算清楚</h1>
+        <p class="lede">平台佣金、达人佣金、广告、物流、退货损耗和税费，一次算清。无需注册，数据只留在你的浏览器。</p>
+        <div class="trust-row" aria-label="产品特点">
+          <span>无需注册</span><span>本机计算</span><span>免费单件版</span>
+        </div>
+      </div>
+      <div class="hero-metric" aria-label="核心指标">
+        <div>
+          <span>定价前先看</span>
+          <strong>单件净利</strong>
+        </div>
+        <div>
+          <span>广告投入上限</span>
+          <strong>保本 CPA</strong>
+        </div>
+        <div>
+          <span>上架之前</span>
+          <strong>保本售价</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section" id="calculator">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">免费计算器</p>
+          <h2>填写单件商品的收支</h2>
+        </div>
+        <div class="status-wrap">
+          <span>经营状态</span>
+          <strong id="status-pill" class="status-pill">计算中</strong>
+        </div>
+      </div>
+
+      <div class="calculator-shell">
+        <form class="input-panel" id="profit-form">
+          <fieldset>
+            <legend>收入</legend>
+            <label class="field">
+              <span>实际成交价</span>
+              <span class="input-wrap"><input data-key="price" id="price" type="number" min="0" step="0.01" value="89"><b>元</b></span>
+              <small>扣除优惠券后，顾客实际支付金额</small>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>每单固定成本</legend>
+            <div class="field-grid">
+              <label class="field"><span>商品成本</span><span class="input-wrap"><input data-key="productCost" id="product-cost" type="number" min="0" step="0.01" value="28"><b>元</b></span></label>
+              <label class="field"><span>物流运费</span><span class="input-wrap"><input data-key="shipping" id="shipping" type="number" min="0" step="0.01" value="6"><b>元</b></span></label>
+              <label class="field"><span>包装耗材</span><span class="input-wrap"><input data-key="packaging" id="packaging" type="number" min="0" step="0.01" value="2"><b>元</b></span></label>
+              <label class="field"><span>单笔广告</span><span class="input-wrap"><input data-key="advertising" id="advertising" type="number" min="0" step="0.01" value="12"><b>元</b></span></label>
+              <label class="field"><span>其他成本</span><span class="input-wrap"><input data-key="other" id="other" type="number" min="0" step="0.01" value="3"><b>元</b></span></label>
+              <label class="field"><span>预计月销量</span><span class="input-wrap"><input data-key="monthlyOrders" id="monthly-orders" type="number" min="0" step="1" value="100"><b>单</b></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>比例扣费</legend>
+            <div class="field-grid">
+              <label class="field"><span>平台佣金</span><span class="input-wrap"><input data-key="platformRate" id="platform-rate" type="number" min="0" step="0.1" value="5"><b>%</b></span></label>
+              <label class="field"><span>达人 / 联盟</span><span class="input-wrap"><input data-key="affiliateRate" id="affiliate-rate" type="number" min="0" step="0.1" value="0"><b>%</b></span></label>
+              <label class="field"><span>税费 / 支付</span><span class="input-wrap"><input data-key="taxRate" id="tax-rate" type="number" min="0" step="0.1" value="1"><b>%</b></span></label>
+              <label class="field"><span>退款损耗</span><span class="input-wrap"><input data-key="returnLossRate" id="return-loss-rate" type="number" min="0" step="0.1" value="3"><b>%</b></span></label>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="button" class="button secondary" id="reset-form">恢复示例</button>
+            <button type="button" class="button secondary" id="export-csv">导出 CSV</button>
+            <button type="button" class="button secondary" id="copy-result">复制结果</button>
+            <button type="button" class="button secondary" id="print-result">打印</button>
+          </div>
+        </form>
+
+        <section class="result-panel" aria-live="polite">
+          <div class="primary-result">
+            <span>预计单件净利润</span>
+            <strong id="result-net-profit">¥0.00</strong>
+            <small>已扣除比例费用、商品、物流、包装、广告与其他成本</small>
+          </div>
+
+          <div class="result-grid">
+            <article><span>净利率</span><strong id="result-margin">0.0%</strong></article>
+            <article><span>保本售价</span><strong id="result-break-even">¥0.00</strong><small>含当前广告</small></article>
+            <article><span>最大广告成本</span><strong id="result-max-ad">¥0.00</strong><small>其余成本不变</small></article>
+            <article><span>广告 ROAS</span><strong id="result-roas">0.00x</strong></article>
+            <article><span>月度净利润</span><strong id="result-monthly-profit">¥0.00</strong></article>
+            <article><span>月度销售额</span><strong id="result-monthly-revenue">¥0.00</strong></article>
+          </div>
+
+          <div class="cost-bar" aria-label="收入构成">
+            <span id="bar-net-profit" class="bar-profit"></span>
+            <span id="bar-percentage" class="bar-percentage"></span>
+            <span id="bar-fixed" class="bar-fixed"></span>
+          </div>
+          <div class="bar-legend"><span>净利润</span><span>比例扣费</span><span>固定成本</span></div>
+          <p class="warning" id="result-warning"></p>
+        </section>
+      </div>
+    </section>
+
+    <section class="bundle-section" id="bundle">
+      <div class="bundle-copy">
+        <p class="eyebrow">批量经营版</p>
+        <h2>从算一单，到管 300 个 SKU</h2>
+        <p>Excel 工作簿把单件测算、批量利润、月度销量和平台汇总放进一个文件。适合新品定价、活动复盘和每月利润盘点。</p>
+        <ul class="feature-list">
+          <li><strong>批量 SKU 利润表</strong><span>300 行公式已配置，可直接录入售价、成本、费率和月销量。</span></li>
+          <li><strong>月度经营看板</strong><span>汇总销售额、净利润、盈利与亏损 SKU 数量。</span></li>
+          <li><strong>快速测算页</strong><span>与网页计算器一致的保本售价和最大广告成本。</span></li>
+          <li><strong>离线永久使用</strong><span>下载一次，长期本地使用，无订阅和账号绑定。</span></li>
+        </ul>
+      </div>
+      <aside class="price-card">
+        <span>一次性购买</span>
+        <div class="price"><sup>US$</sup>2.99</div>
+        <p>约 ¥21。无订阅，不含定制服务。</p>
+        <a id="checkout-button" class="button primary" href="#purchase-note" aria-disabled="true">购买 300 个 SKU 完整工作簿</a>
+        <p class="purchase-note" id="purchase-note">支付链接将在销售账户获批准后启用。免费计算器不受影响。</p>
+        <a class="text-link" href="product/profit-compass-preview.xlsx" download>下载 20 个 SKU 试用工作簿</a>
+      </aside>
+    </section>
+
+    <section class="method-section" id="method">
+      <div>
+        <p class="eyebrow">计算方法</p>
+        <h2>公式简单，结果透明</h2>
+      </div>
+      <div class="formula-list">
+        <article><span>比例扣费</span><code>成交价 ×（平台率 + 达人率 + 税费率 + 退款损耗率）</code></article>
+        <article><span>单件净利</span><code>成交价 − 比例扣费 − 固定成本</code></article>
+        <article><span>保本售价</span><code>全部固定成本 ÷（1 − 比例扣费率）</code></article>
+        <article><span>最大广告成本</span><code>成交价 ×（1 − 比例扣费率）− 非广告固定成本</code></article>
+      </div>
+      <p class="disclaimer">费率和税务规则会变化，请按你的平台后台、合同和当地规定修改输入。本工具用于经营测算，不构成税务、法律或会计建议。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>净利罗盘 Profit Compass</strong><span>隐私优先的电商利润工具</span></div>
+    <div><a href="https://github.com/iamcuteclaw/profit-compass">开源代码</a><a href="#calculator">免费计算</a></div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
