@@ -1,0 +1,35 @@
+{
+  "innerWidth": 1440,
+  "docScrollWidth": 1440,
+  "bodyScrollWidth": 1440,
+  "headerAction": {
+    "left": 982.5,
+    "right": 1280,
+    "top": 1857.5625,
+    "bottom": 1899.5625,
+    "width": 297.5
+  },
+  "hero": {
+    "left": 130,
+    "right": 794.796875,
+    "top": 216.484375,
+    "bottom": 511,
+    "width": 664.796875
+  },
+  "lede": {
+    "left": 130,
+    "right": 794.796875,
+    "top": 402.4375,
+    "bottom": 461.3125,
+    "width": 664.796875
+  },
+  "calculator": {
+    "left": 130,
+    "right": 1310,
+    "top": 765.53125,
+    "bottom": 1531.625,
+    "width": 1180
+  },
+  "netProfit": "¥29.99",
+  "status": "健康"
+}
