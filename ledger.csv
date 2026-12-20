@@ -1,0 +1,3 @@
+date,record_type,currency,amount_cny,net_receipts_cny,verified_transaction_id,channel,notes
+2026-12-20,expense,CNY,0,0,,local,Initial zero-cost infrastructure only
+2026-12-20,revenue,CNY,0,0,,none,No paid transaction has occurred
