@@ -1,0 +1,11 @@
+{
+  "status": "draft_not_published",
+  "suggestedPrice": {
+    "amount": 2.99,
+    "currency": "USD",
+    "billing": "one_time"
+  },
+  "revenueTargetCnyPerMonth": 60,
+  "operatingCostCeilingCnyPerMonth": 30,
+  "salesRequiredAtSuggestedPrice": "3-6 after verified fees and exchange rate"
+}
