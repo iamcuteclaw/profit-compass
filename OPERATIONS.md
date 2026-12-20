@@ -21,9 +21,12 @@ Recurring cost ceiling: CNY 30 per month; current planned infrastructure cost is
 
 ## Current Product State
 
+- Free site: live at https://iamcuteclaw.github.io/profit-compass/ and verified over HTTPS.
 - Offline single-SKU calculator: built and tested.
 - Paid 300-SKU workbook: generated and verified from formulas.
 - Sales page and Gumroad listing copy: prepared.
+- Public source: https://github.com/iamcuteclaw/profit-compass
+- Paid production repository: private and access-controlled on GitHub.
 - Free hosting plan: GitHub Pages static site; no database, analytics, or server process.
 - Checkout: intentionally not enabled until the human approves creation/operation of a seller/payment account.
 
@@ -34,6 +37,7 @@ Recurring cost ceiling: CNY 30 per month; current planned infrastructure cost is
 - Built the Excel product with quick calculation, batch SKU formulas, monthly dashboard, and usage guidance.
 - Added automated JavaScript and workbook verification.
 - Created this operations ledger and evidence record.
+- Deployed the public site with GitHub Pages and verified the paid workbook is absent from public contents.
 
 ## Current Obstacles
 
@@ -66,3 +70,4 @@ No customer feedback has been received. No testimonials, users, or transactions 
 - 2026-12-20: Selected a focused e-commerce profit calculator and paid batch workbook because public alternatives demonstrate demand and the product can be hosted and delivered at low cost.
 - 2026-12-20: Rejected paid ads, domains, and subscriptions because there is no revenue yet and no approval for financial commitments.
 - 2026-12-20: Kept platform rates editable to reduce compliance and maintenance risk.
+- 2026-12-20: Deployed the free product to GitHub Pages and separated the paid workbook into a private repository.
