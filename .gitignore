@@ -1,0 +1,7 @@
+/private-product/
+# Paid assets remain outside the public deployment
+/product/
+/scripts/build_workbook.py
+/scripts/__pycache__/
+node_modules/
+*.log
